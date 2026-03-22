@@ -1,0 +1,36 @@
+body {
+    background-color: f4E3F7; 
+}
+
+.reviewgo {
+    display: flex;           /* side by side layout */
+    align-items: flex-start; /* aligns text with top of image */
+    gap: 20px;               /* space between image and text */
+    margin-top: 50px;  
+
+}
+
+/* Image styling */
+.reviewgo img {
+    margin-top: 100px;
+    height: 550px;
+    width: 400px;
+         /* optional rounded corners */
+    object-fit: cover;       /* makes sure image doesn't stretch */
+}
+
+/* Text styling */
+.reviewtext1 h2 {
+    margin-top: 120px;
+    font-size: 60px;
+   
+}
+
+.reviewtext1 p {
+    font-size: 22px;
+    margin-left: 20px;
+    margin-top: 50px;
+    line-height: 1.5;
+    margin-right: 10px;
+
+}
